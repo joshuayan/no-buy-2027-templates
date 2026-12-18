@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "year": 2027,
+  "rules": [
+    {"tier": "red", "category": "Fast Fashion & Impulse Apparel", "monthly_est": 120},
+    {"tier": "red", "category": "Extra Skincare Backups (Before Empty)", "monthly_est": 45},
+    {"tier": "red", "category": "Novelty Mugs, Candles & Decor", "monthly_est": 35},
+    {"tier": "red", "category": "Late-Night App Scroll Purchases", "monthly_est": 60},
+    {"tier": "yellow", "category": "Coffee & Social Dining", "monthly_est": 80, "cap_note": "Planned with friends only"},
+    {"tier": "yellow", "category": "Gifts & Birthdays", "monthly_est": 50, "cap_note": "Annual gift cap"},
+    {"tier": "yellow", "category": "One-In-One-Out Clothing", "monthly_est": 40, "cap_note": "Replace worn essentials only"},
+    {"tier": "yellow", "category": "Books & Media", "monthly_est": 15, "cap_note": "Try Libby / public library first"},
+    {"tier": "green", "category": "Groceries & Household Staples", "monthly_est": 0},
+    {"tier": "green", "category": "Rent, Mortgage & Utilities", "monthly_est": 0},
+    {"tier": "green", "category": "Medical, Dental & Health", "monthly_est": 0},
+    {"tier": "green", "category": "Pet Care & Safety Repairs", "monthly_est": 0}
+  ]
+}

@@ -1,0 +1,4 @@
+item,category,price_usd,date_added,wait_until,trigger,decision
+Ergonomic Desk Lamp,Home Office,68,2027-01-04,2027-02-03,Late-night ad,pending
+Running Shoes (Replacement),Fitness,135,2027-01-12,2027-02-11,Worn sole,pending
+Seasonal Ceramic Mug,Decor,24,2027-01-18,2027-02-17,Store email promo,skipped
